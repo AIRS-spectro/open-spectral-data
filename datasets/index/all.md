@@ -2,7 +2,7 @@
 
 # All records
 
-24 records.
+26 records.
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [besb](../records/besb.md) | Brazilian Soil Spectral Library (BESB) | dataset | soil-science | laboratory | VNIR (nm); MIR (cm-1) | 16084 | open | CC-BY-4.0 | medium |
 | [caf](../records/caf.md) | Central Africa soil spectral library (CAF) | dataset | soil-science | laboratory | MIR (cm-1) | 1852 | open | CC-BY-4.0 | medium |
 | [cassl](../records/cassl.md) | Central African Soil Spectral Library (CASSL) | dataset | soil-science | laboratory | MIR (cm-1) | 1800 | open | unknown | medium |
+| [coconut-milk-water-ftir](../records/coconut-milk-water-ftir.md) | Coconut milk water-adulteration FTIR data | dataset | food-feed-quality | laboratory | selected workbook wavelength headers; provider labels nm (nm) | 42 | open | CC-BY-4.0 | medium |
 | [gpkor](../records/gpkor.md) | Gyeonggi Province NIR soil spectral library, South Korea (GPKOR) | dataset | soil-science | laboratory | NIR (nm) | 1500 | open | CC-BY-4.0 | medium |
 | [hlf-can](../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
 | [hsdos](../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | VNIR (nm) | 5490 | open | CC-BY-4.0 | medium |
@@ -29,4 +30,5 @@
 | [ossl](../records/ossl.md) | Open Soil Spectral Library (OSSL) v1.3 | aggregator | soil-science | laboratory | MIR (cm-1); VNIR (nm); NIR (nm) | 88867 | open | mixed (per source dataset) | medium |
 | [pds-spectra](../records/pds-spectra.md) | NASA PDS Geosciences Node Spectral Library and RELAB | portal | astronomy | laboratory | UV-far-IR (nm) | unknown | open | unknown | low |
 | [pork-nir-tecator](../records/pork-nir-tecator.md) | Minced pork meat NIR dataset (Tecator) | dataset | food-feed-quality | laboratory | NIR (nm) | 215 | open | Public Domain (Tecator terms) | medium |
+| [sugar-process](../records/sugar-process.md) | Sugar Process | dataset | food-feed-quality | laboratory | fluorescence excitation (nm); fluorescence emission (nm) | 268 | open | unknown | medium |
 | [ws-swind](../records/ws-swind.md) | Southwestern India watershed soil spectral library (WS_SWIND) | dataset | soil-science | laboratory | MIR (cm-1) | 189 | open | CC-BY-4.0 | medium |
