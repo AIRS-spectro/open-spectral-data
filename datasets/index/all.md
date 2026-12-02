@@ -2,7 +2,7 @@
 
 # All records
 
-24 records.
+25 records.
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [afsis-nisis](../records/afsis-nisis.md) | AfSIS Phase 2 — NiSIS (Nigeria) | dataset | soil-science | laboratory | MIR (cm-1) | 1491 | open | CC-BY-4.0 | medium |
 | [afsis-tansis](../records/afsis-tansis.md) | AfSIS Phase 2 — TanSIS (Tanzania) | dataset | soil-science | laboratory | MIR (cm-1) | 29300 | open | CC-BY-4.0 | medium |
 | [aut](../records/aut.md) | Austrian NIR soil spectral library (AUT) | dataset | soil-science | laboratory | NIR (nm) | 2129 | open | CC-BY-4.0 | medium |
+| [bacteria-id](../records/bacteria-id.md) | Bacteria-ID | dataset | medical-biological | laboratory | Raman shift (cm-1) | unknown | open | unknown | medium |
 | [besb](../records/besb.md) | Brazilian Soil Spectral Library (BESB) | dataset | soil-science | laboratory | VNIR (nm); MIR (cm-1) | 16084 | open | CC-BY-4.0 | medium |
 | [caf](../records/caf.md) | Central Africa soil spectral library (CAF) | dataset | soil-science | laboratory | MIR (cm-1) | 1852 | open | CC-BY-4.0 | medium |
 | [cassl](../records/cassl.md) | Central African Soil Spectral Library (CASSL) | dataset | soil-science | laboratory | MIR (cm-1) | 1800 | open | unknown | medium |
