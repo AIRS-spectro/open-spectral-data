@@ -2,7 +2,7 @@
 
 # All records
 
-24 records.
+27 records.
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | [besb](../records/besb.md) | Brazilian Soil Spectral Library (BESB) | dataset | soil-science | laboratory | VNIR (nm); MIR (cm-1) | 16084 | open | CC-BY-4.0 | medium |
 | [caf](../records/caf.md) | Central Africa soil spectral library (CAF) | dataset | soil-science | laboratory | MIR (cm-1) | 1852 | open | CC-BY-4.0 | medium |
 | [cassl](../records/cassl.md) | Central African Soil Spectral Library (CASSL) | dataset | soil-science | laboratory | MIR (cm-1) | 1800 | open | unknown | medium |
+| [corn-eigenvector](../records/corn-eigenvector.md) | Corn | dataset | food-feed-quality | laboratory | near-infrared (nm) | 80 | open | unknown | medium |
 | [gpkor](../records/gpkor.md) | Gyeonggi Province NIR soil spectral library, South Korea (GPKOR) | dataset | soil-science | laboratory | NIR (nm) | 1500 | open | CC-BY-4.0 | medium |
 | [hlf-can](../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
 | [hsdos](../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | VNIR (nm) | 5490 | open | CC-BY-4.0 | medium |
@@ -22,6 +23,8 @@
 | [lf-bra](../records/lf-bra.md) | Farm-scale soil spectral library, Brazil (LF_BRA) | dataset | soil-science | laboratory | VNIR (nm) | 102 | open | CC-BY-4.0 | medium |
 | [lithium-hyperspectral-cn](../records/lithium-hyperspectral-cn.md) | Clay-type lithium deposit proximal hyperspectral dataset (China) | dataset | geoscience | laboratory, field | SWIR (nm) | unknown | open | CC-BY-4.0 | low |
 | [lucas](../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | MIR (cm-1); VNIR (nm) | unknown | registration | unknown | low |
+| [mango-dry-matter-anderson](../records/mango-dry-matter-anderson.md) | Australian mango dry matter and near-infrared spectra | dataset | food-feed-quality | laboratory | visible / near-infrared; original series coverage (nm) | unknown | open | CC-BY-4.0 | medium |
+| [milk-composition-transmittance-nir](../records/milk-composition-transmittance-nir.md) | Milk composition near-infrared transmittance data | dataset | food-feed-quality | laboratory | near-infrared (nm) | 1224 | open | CC-BY-4.0 | medium |
 | [mtq](../records/mtq.md) | Martinique NIR soil spectral library (MTQ) | dataset | soil-science | laboratory | NIR (nm) | 516 | open | CC-BY-4.0 | medium |
 | [neospectra-nir](../records/neospectra-nir.md) | NeoSpectra handheld NIR soil spectral dataset | dataset | soil-science | handheld | NIR (nm) | 2106 | open | CC-BY-4.0 | medium |
 | [nvcl](../records/nvcl.md) | National Virtual Core Library (NVCL) | portal | geoscience | other | not stated (nm) | unknown | open | unknown | low |
