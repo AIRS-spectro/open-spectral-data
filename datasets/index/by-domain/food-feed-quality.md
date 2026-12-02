@@ -8,4 +8,4 @@ Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vo
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
-| [pork-nir-tecator](../../records/pork-nir-tecator.md) | Minced pork meat NIR dataset (Tecator) | dataset | food-feed-quality | laboratory | NIR (nm) | 215 | open | Public Domain (Tecator terms) | medium |
+| [pork-nir-tecator](../../records/pork-nir-tecator.md) | Tecator chopped-meat NIR dataset | dataset | food-feed-quality | laboratory | NIR (nm) | unknown | open | Tecator dataset permission notice (retain notice on redistribution) | high |
