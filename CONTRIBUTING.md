@@ -32,3 +32,7 @@ Thank you for considering contributing to this project 🎉
     Before opening the PR, run `uv run scripts/build_indexes.py` and commit the result,
     then run `uv run scripts/validate_records.py` from the repository root and fix
     anything it reports.
+
+    CI runs the same two commands on every pull request into `main`, and also enforces
+    the PR caps in [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md):
+    at most 20 records and under ~500 changed lines excluding generated pages.

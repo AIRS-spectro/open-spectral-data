@@ -19,9 +19,16 @@ README.md                     Project intro; points at the dataset index
 CONTRIBUTING.md               Contributor-facing quick guide
 .gitignore                    Ignores .documents, .screenshots, .venv/ and
                               __pycache__/ (tracked file)
+.gitattributes                Marks generated pages linguist-generated so diffs
+                              collapse in review
 AGENTS.md                     This file
 pyproject.toml                uv project: requires-python >=3.11, PyYAML
 uv.lock                       Locked tooling dependencies; run scripts with uv run
+.github/
+  CODEOWNERS                  Code owner for the shared contract and root docs
+  PULL_REQUEST_TEMPLATE.md    Pull request checklist: scope, evidence, verification
+  workflows/
+    validate-records.yml      CI: validates records, checks stale pages and PR shape
 scripts/
   build_indexes.py            Regenerates datasets/README.md and datasets/index/**
   validate_records.py         Validates records and checks the generated pages
@@ -136,6 +143,17 @@ These come from the spec; follow them rather than inventing precision.
   generators that read them. Do not change them unless unavoidable, and never as a side
   effect of adding or editing a record. A genuinely new domain, field or validation rule
   is a deliberate contract change, in its own commit.
+- **Code ownership.** `.github/CODEOWNERS` names the code owner for the shared
+  contract (`datasets/controlled-vocab.yaml`, `datasets/RECORD-FORMAT.md`,
+  `scripts/`) and the repository's own contributor documentation (`README.md`,
+  `CONTRIBUTING.md`, `AGENTS.md`). Changes to those paths require code-owner
+  review, and must start with an approved GitHub issue describing the change: do
+  not open a pull request that edits them without a linked, approved issue.
+- **Review load.** Keep each pull request reviewable in one sitting: at most 20
+  records and under ~500 changed lines excluding generated pages. Do a contract
+  change, a record deletion, and a refactor each in its own pull request.
+  Regenerate the generated pages in their own commit, never in a commit that
+  touches records, the contract or root docs.
 - **Commit grouping.** One concern per commit: pure `git mv` moves separate from
   content edits; record changes separate from index/doc regeneration; unrelated
   whitespace or config changes separate again. Do not bundle `.documents/`,
