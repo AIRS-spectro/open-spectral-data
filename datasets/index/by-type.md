@@ -2,9 +2,9 @@
 
 # Records by type
 
-24 records.
+25 records.
 
-## dataset (19)
+## dataset (20)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | [neospectra-nir](../records/neospectra-nir.md) | NeoSpectra handheld NIR soil spectral dataset | dataset | soil-science | handheld | NIR (nm) | 2106 | open | CC-BY-4.0 | medium |
 | [nz-pinus-mir](../records/nz-pinus-mir.md) | New Zealand Pinus radiata forest soil MIR library | dataset | soil-science | laboratory | MIR (cm-1) | unknown | open | unknown | low |
 | [pork-nir-tecator](../records/pork-nir-tecator.md) | Minced pork meat NIR dataset (Tecator) | dataset | food-feed-quality | laboratory | NIR (nm) | 215 | open | Public Domain (Tecator terms) | medium |
+| [portable-nir-forensic-samples](../records/portable-nir-forensic-samples.md) | Portable-NIR forensic samples | dataset | forensics | handheld | device-dependent near-infrared (nm) | unknown | open | CC-BY-4.0 | medium |
 | [ws-swind](../records/ws-swind.md) | Southwestern India watershed soil spectral library (WS_SWIND) | dataset | soil-science | laboratory | MIR (cm-1) | 189 | open | CC-BY-4.0 | medium |
 
 ## collection (2)
