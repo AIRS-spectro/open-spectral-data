@@ -1,0 +1,34 @@
+# Guardrail paths: the shared contract (vocabulary, record schema, generators) and
+# the repository's own contributor documentation. Changes here must not ride along
+# with a record edit, so each path is owned by a single code owner.
+#
+# Owners: @zefangshen. A CODEOWNERS entry only resolves if the account has write
+# access to the repository; one that does not resolve is silently ignored by GitHub.
+#
+# POLICY — the following is a stated team policy, not something this file can
+# enforce: changes to the guardrail-related files below may only be made by first
+# submitting a GitHub issue describing the change and getting it approved. Do not
+# open a pull request that edits these files without a linked, approved issue.
+# CODEOWNERS cannot express an issue-only workflow; it only requests or requires
+# review from the named owner, so this rule relies on contributors following it.
+#
+# Note: CODEOWNERS only blocks a merge once branch protection (or a ruleset) for
+# `main` enables "Require review from Code Owners" and forbids approval by the
+# pull-request author. Absent those settings this file merely auto-requests
+# reviewers, so "only the code owner may change these paths" is not enforced by
+# this file alone. That is a repository-owner decision, not part of this draft.
+
+# Shared contract
+datasets/controlled-vocab.yaml   @zefangshen
+datasets/RECORD-FORMAT.md        @zefangshen
+scripts/                         @zefangshen
+
+# Repository documentation (leading slash anchors to the repository root, so the
+# generated datasets/README.md is not captured by the README.md rule)
+/README.md                       @zefangshen
+/CONTRIBUTING.md                 @zefangshen
+/AGENTS.md                       @zefangshen
+
+# Everything else keeps normal review; no owner is forced.
+# Uncomment to require a maintainer on every change as well:
+# *                              @zefangshen
